@@ -1,0 +1,27 @@
+version: "3.9"
+
+services:
+  userservice:
+    build:
+      context: ./UserService
+    ports:
+      - "5000:80"
+    container_name: userservice
+
+  authservice:
+    build:
+      context: ./AuthService
+    ports:
+      - "5001:80"
+    depends_on:
+      - userservice
+    container_name: authservice
+
+  orderservice:
+    build:
+      context: ./OrderService
+    ports:
+      - "5002:80"
+    depends_on:
+      - userservice
+    container_name: orderservice

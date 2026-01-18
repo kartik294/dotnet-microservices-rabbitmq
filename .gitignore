@@ -1,0 +1,17 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Environment files
+appsettings.Development.json
+appsettings.Production.json
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
